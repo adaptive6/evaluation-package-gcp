@@ -1,0 +1,11 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!terraform.tfvars.example
+function.zip
+crash.log
+tfplan
+*.tfplan
+backend.hcl
+*.tfvars.json
